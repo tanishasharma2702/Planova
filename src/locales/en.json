@@ -1,0 +1,284 @@
+{
+  "brand": {
+    "name": "PLANOVA",
+    "tagline": "Plan Smart. Celebrate Big.",
+    "shortDesc": "The all-in-one AI event planning platform for modern celebrations. From royal weddings to corporate summits, bring every detail to life with 3D visualization, smart budgeting, and NOVA AI."
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "features": "Features",
+    "categories": "Event Types",
+    "aiNova": "NOVA AI",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "login": "Sign In",
+    "register": "Create Account",
+    "dashboard": "My Dashboard"
+  },
+  "hero": {
+    "badge": "AI-Powered Event Architecture",
+    "headline": "Plan Smart.",
+    "headlineAccent": "Celebrate Big.",
+    "subheadline": "Craft extraordinary Indian & global celebrations with NOVA, your personal AI co-planner. Complete with interactive 3D decoration previews, bespoke digital invitations, guest RSVP tracking, and intelligent budget optimization.",
+    "ctaStart": "Start Planning Free",
+    "ctaExplore": "Explore 3D Theme Studio",
+    "trustCount": "Intelligent Celebration Planning Designed for Indian & Global Events",
+    "stats": {
+      "events": "Full AI",
+      "eventsLabel": "Planning Suite",
+      "satisfaction": "3D Spatial",
+      "satisfactionLabel": "Decor Preview",
+      "themes": "Zero Cost",
+      "themesLabel": "Free Architecture",
+      "aiTime": "< 60s",
+      "aiTimeLabel": "Full AI Plan Generation"
+    }
+  },
+  "howItWorks": {
+    "badge": "Simple & Magical Workflow",
+    "title": "How PLANOVA Works",
+    "subtitle": "From vague idea to a flawlessly executed celebration in four simple steps.",
+    "step1": {
+      "title": "1. Define Your Vision",
+      "desc": "Tell PLANOVA your event type, guest count, city, dates, and budget preference—whether a grand Mehendi night or a tech conference."
+    },
+    "step2": {
+      "title": "2. AI Crafts Your Blueprint",
+      "desc": "NOVA AI instantly generates an itemized budget, vendor checklist, timeline schedule, catering menu, and entertainment suggestions."
+    },
+    "step3": {
+      "title": "3. Visualize in 3D Studio",
+      "desc": "Step into our interactive 3D studio to customize royal stage backdrops, floral mandaps, lighting, seating, and color harmonies in real-time."
+    },
+    "step4": {
+      "title": "4. Invite, Track & Celebrate",
+      "desc": "Design luxury digital invitations, track RSVPs seamlessly, manage expenses, and follow a stress-free countdown to the big day."
+    }
+  },
+  "features": {
+    "badge": "End-to-End Capabilities",
+    "title": "Everything You Need for a Flawless Event",
+    "subtitle": "Replace dozens of spreadsheets, chaotic WhatsApp groups, and guesswork with one unified, elegant workspace.",
+    "aiPlanner": {
+      "title": "Intelligent AI Event Planner",
+      "desc": "Bespoke itineraries, catering menus, vendor questions, and risk mitigation generated specifically for Indian and international traditions."
+    },
+    "theme3d": {
+      "title": "Interactive 3D Theme Studio",
+      "desc": "Walk through 3D event setups. Rotate angles, change floral palettes, adjust chandeliers, and preview stage decor before spending a rupee."
+    },
+    "invitation": {
+      "title": "Couture Digital Invitation Maker",
+      "desc": "Bilingual wedding cards, modern party e-invites, dynamic QR codes, and instant PDF/PNG high-resolution downloads."
+    },
+    "guests": {
+      "title": "Guest Management & RSVPs",
+      "desc": "Real-time attendance tracking, dietary preferences, family grouping, and automatic follow-up reminders."
+    },
+    "budget": {
+      "title": "Smart Budget & Expense Tracker",
+      "desc": "Visual analytics, category breakdown (venue, catering, decor, entertainment), and intelligent overrun alerts."
+    },
+    "checklist": {
+      "title": "Dynamic Checklist & Timeline",
+      "desc": "Milestone-driven countdowns from 6 months out to day-of run-sheets so no detail slips through the cracks."
+    }
+  },
+  "categories": {
+    "badge": "Curated for Every Occasion",
+    "title": "Explore Event Categories",
+    "subtitle": "Specialized workflows and curated 3D themes crafted for rich cultural traditions and modern gatherings.",
+    "all": "All Categories",
+    "personal": "Personal Celebrations",
+    "wedding": "Wedding Events",
+    "religious": "Religious & Festivals",
+    "family": "Family Milestones",
+    "college": "College & Youth",
+    "professional": "Corporate & Tech",
+    "social": "Social & Community",
+    "other": "Custom Events",
+    "viewDetails": "Explore Checklist & Themes",
+    "planCategory": "Plan This Event"
+  },
+  "aiNova": {
+    "badge": "Meet Your Event Architect",
+    "title": "NOVA – The Heart of PLANOVA",
+    "subtitle": "An AI assistant that understands the nuance of Indian celebrations, guest hospitality, budget realities, and aesthetic perfection.",
+    "cardTitle": "Chat with NOVA in English, Hindi or Hinglish",
+    "prompt1": "“Suggest a pastel floral Mehendi decor theme under ₹2,50,000 in Jaipur”",
+    "prompt2": "“500 guests ke liye pure vegetarian royal banquet menu draft karo”",
+    "prompt3": "“Generate a countdown checklist for a college cultural fest starting in 30 days”",
+    "capabilities": [
+      "Multilingual fluency (English, हिन्दी & Hinglish)",
+      "Deep understanding of Indian traditions & rituals",
+      "Real-time budget allocation & cost estimation",
+      "Vendor quotation and negotiation guidance"
+    ],
+    "statusOnline": "NOVA is active & ready to plan"
+  },
+  "whyUs": {
+    "badge": "The PLANOVA Advantage",
+    "title": "Why Modern Planners Choose PLANOVA",
+    "subtitle": "See how PLANOVA transforms stressful chaos into joyful celebration.",
+    "planovaTitle": "With PLANOVA",
+    "traditionalTitle": "Traditional Planning",
+    "points": [
+      {
+        "feature": "3D Visual Preview",
+        "planova": "Real-time 3D decoration & spatial walk-through",
+        "traditional": "Unclear 2D sketches or Pinterest mood boards"
+      },
+      {
+        "feature": "Budget Estimation",
+        "planova": "Accurate, AI-optimized breakdown with cost caps",
+        "traditional": "Frequent 30-50% surprise budget overshoots"
+      },
+      {
+        "feature": "Timeline Planning",
+        "planova": "Automated chronological milestone checklists",
+        "traditional": "Scattered diary notes and missed deadlines"
+      },
+      {
+        "feature": "Language Support",
+        "planova": "Seamless English and Hindi native experience",
+        "traditional": "Only rigid single-language foreign software"
+      },
+      {
+        "feature": "Digital Invitations",
+        "planova": "Integrated couture designer with live RSVP sync",
+        "traditional": "Manual graphic designer fees & WhatsApp chaos"
+      }
+    ]
+  },
+  "about": {
+    "badge": "Our Story",
+    "title": "Reimagining How People Gather",
+    "story": "Celebrations are the milestones of human connection—from the joyous laughter of a Haldi ceremony to the inspiring energy of a startup product launch. Yet, behind every memorable evening lies months of overwhelming coordination, fragmented budgets, and anxiety.",
+    "mission": "At PLANOVA, we combine modern artificial intelligence, spatial 3D visualization, and deep cultural reverence to empower anyone to plan unforgettable celebrations with confidence, clarity, and joy.",
+    "pillars": {
+      "p1Title": "Cultural Respect",
+      "p1Desc": "Engineered with tailored nuances for Indian ceremonies, regional traditions, and modern celebrations.",
+      "p2Title": "Design Excellence",
+      "p2Desc": "3D visual tools that bridge imagination and real-world execution with photorealistic fidelity.",
+      "p3Title": "Financial Transparency",
+      "p3Desc": "Realistic cost modeling that ensures you celebrate grandly without stressful financial surprises."
+    }
+  },
+  "faq": {
+    "badge": "Got Questions?",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about planning your dream event on PLANOVA.",
+    "items": [
+      {
+        "q": "What is PLANOVA and how does NOVA AI assist me?",
+        "a": "PLANOVA is a comprehensive AI-powered event planning platform. NOVA is our dedicated AI event architect who generates complete event itineraries, realistic budgets, vendor checklists, catering menus, and decoration themes based on your specific requirements."
+      },
+      {
+        "q": "Can I use PLANOVA in Hindi?",
+        "a": "Yes! PLANOVA offers complete native support for both English and Hindi. Every button, form, checklist, NOVA conversation, and invitation template seamlessly switches according to your language preference."
+      },
+      {
+        "q": "How does the 3D Theme Studio work?",
+        "a": "Our 3D Theme Studio renders interactive 3D environments where you can rotate stages, test different floral backdrops, experiment with warm/cool lighting, and arrange seating layouts before finalizing decor with vendors."
+      },
+      {
+        "q": "Are the AI budget estimates realistic for Indian cities?",
+        "a": "Yes. NOVA's financial models account for Tier-1, Tier-2, and Tier-3 Indian city pricing benchmarks across venues, catering per plate, decor scale, photography, and entertainment."
+      },
+      {
+        "q": "Can I download my digital invitations as PDF or images?",
+        "a": "Absolutely. You can customize fonts, bilingual messages, backgrounds, and export in high-resolution PNG, JPG, or print-ready PDF formats."
+      },
+      {
+        "q": "Is my account and event information private?",
+        "a": "Yes, security and privacy are fundamental. Your event details, guest contact lists, budgets, and invitations are encrypted and accessible only through your authenticated account."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "We're Here For You",
+    "title": "Get in Touch With Our Team",
+    "subtitle": "Have a custom enterprise event, vendor inquiry, or feedback? Send us a message.",
+    "name": "Your Name",
+    "namePlaceholder": "e.g. Mudit Sharma",
+    "email": "Email Address",
+    "emailPlaceholder": "mudit@example.com",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+91 98765 43210",
+    "eventInterest": "Event of Interest",
+    "message": "Message / Details",
+    "messagePlaceholder": "Tell us about your upcoming celebration...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Thank you! Your message has been received. Our event specialists will contact you shortly.",
+    "info": {
+      "addressTitle": "Project Context",
+      "address": "College Engineering Demonstration Project, India",
+      "emailTitle": "Direct Project Inquiries",
+      "email": "demo@planova.app",
+      "phoneTitle": "Live Demo Session",
+      "phone": "Live Project Evaluation & Demonstration"
+    }
+  },
+  "footer": {
+    "tagline": "Plan Smart. Celebrate Big.",
+    "desc": "The modern standard for intelligent, culturally nuanced event planning across India and beyond.",
+    "quickLinks": "Quick Links",
+    "eventTypes": "Event Types",
+    "legal": "Legal & Security",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "security": "Security Architecture",
+    "copyright": "© {{year}} PLANOVA Technologies Inc. All rights reserved.",
+    "madeWith": "Crafted with passion for extraordinary celebrations."
+  },
+  "auth": {
+    "loginTitle": "Welcome Back to PLANOVA",
+    "loginSubtitle": "Access your events, 3D theme studio, and NOVA co-planner.",
+    "registerTitle": "Create Your PLANOVA Account",
+    "registerSubtitle": "Join thousands of host planners creating unforgettable celebrations.",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "confirmPasswordLabel": "Confirm Password",
+    "fullNameLabel": "Full Name",
+    "ageLabel": "Age",
+    "addressLabel": "Residential Address",
+    "cityLabel": "City",
+    "stateLabel": "State",
+    "signInBtn": "Sign In to PLANOVA",
+    "signUpBtn": "Create Account",
+    "forgotPassword": "Forgot password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "avatarSelect": "Choose Your Avatar",
+    "photoOption": "Profile Photo Options",
+    "demoNotice": "Authentication with Firebase will be connected in Phase 2. You can preview the form and interface today!"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "continue": "Continue",
+    "explore": "Explore",
+    "active": "Active",
+    "upcoming": "Upcoming",
+    "completed": "Completed"
+  },
+  "hub": {
+    "overview": "Overview",
+    "smartBudget": "Smart Budget",
+    "guestsRsvp": "Guests & RSVP",
+    "tasksChecklist": "Tasks & Checklist",
+    "scheduleTimeline": "Schedule & Timeline",
+    "vendors": "Vendor Organizer",
+    "documents": "Files & Contracts",
+    "aiInsights": "AI Health Audit",
+    "reports": "Reports & PDF Export",
+    "countdownTitle": "Live Countdown to Celebration",
+    "eventConcluded": "Celebration Concluded",
+    "shareRsvp": "Shareable RSVP Portal",
+    "openWorkspace": "Open Event Workspace"
+  }
+}

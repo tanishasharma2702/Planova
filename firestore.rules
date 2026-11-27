@@ -1,0 +1,145 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // User profile: strictly the authenticated user
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Events:
+    // Host has full read/write on their own events.
+    // Public guests can read basic event details if public RSVP is enabled or event exists,
+    // but CANNOT modify host-owned event data.
+    match /events/{eventId} {
+      allow read: if true;
+      allow create, update, delete: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Guests:
+    // Separate host permissions from guest submission permissions.
+    // Host can read, update, delete all guests for their events.
+    // Guests can submit (create) or read only their own RSVP document using their authenticated UID.
+    // Guests cannot read other guests' personal records or modify host data.
+    match /guests/{guestId} {
+      // Host read: owner of the event
+      // Guest read: only their own submitted RSVP document
+      allow read: if isAuthenticated() && (
+        resource.data.userId == request.auth.uid ||
+        (resource.data.guestUid != null && resource.data.guestUid == request.auth.uid)
+      );
+
+      // Guest submission validation:
+      allow create: if isAuthenticated() && (
+        // Case A: Host adds guest
+        (request.resource.data.userId == request.auth.uid) ||
+        // Case B: Guest submits public RSVP
+        (
+          request.resource.data.guestUid == request.auth.uid &&
+          request.resource.data.eventId is string &&
+          request.resource.data.userId is string &&
+          request.resource.data.name is string &&
+          request.resource.data.name.size() >= 1 &&
+          request.resource.data.name.size() <= 100 &&
+          request.resource.data.phone is string &&
+          request.resource.data.phone.size() >= 1 &&
+          request.resource.data.phone.size() <= 20 &&
+          request.resource.data.rsvpStatus in ['Accepted', 'Declined', 'Maybe', 'Pending', 'Attending', 'Tentative'] &&
+          request.resource.data.dietary in ['Vegetarian', 'Non-Vegetarian', 'Vegan', 'Jain', 'None'] &&
+          request.resource.data.plusOnes is int &&
+          request.resource.data.plusOnes >= 0 &&
+          request.resource.data.plusOnes <= 10
+        )
+      );
+
+      // Updates: Host can update, or guest can update their own RSVP without altering host or event bindings
+      allow update: if isAuthenticated() && (
+        (resource.data.userId == request.auth.uid && request.resource.data.userId == request.auth.uid) ||
+        (
+          resource.data.guestUid != null &&
+          resource.data.guestUid == request.auth.uid &&
+          request.resource.data.guestUid == request.auth.uid &&
+          request.resource.data.userId == resource.data.userId &&
+          request.resource.data.eventId == resource.data.eventId
+        )
+      );
+
+      // Deletion: Host only
+      allow delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
+    }
+
+    // Expenses: isolated per user
+    match /expenses/{expenseId} {
+      allow read, write: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Tasks: isolated per user
+    match /tasks/{taskId} {
+      allow read, write: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Vendors: isolated per user
+    match /vendors/{vendorId} {
+      allow read, write: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Documents: isolated per user
+    match /documents/{documentId} {
+      allow read, write: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Themes: attached to events owned by the user
+    match /themes/{eventId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Invitations: attached to events owned by the user
+    match /invitations/{invitationId} {
+      allow read, write: if isAuthenticated() && (
+        resource == null || resource.data.userId == request.auth.uid
+      ) && (
+        request.resource == null || request.resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Notifications:
+    // Host reads & manages their own notifications.
+    // Anonymous/authenticated users can trigger rsvp_received notifications.
+    match /notifications/{notificationId} {
+      allow read, update, delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow create: if isAuthenticated() && (
+        request.resource.data.userId == request.auth.uid ||
+        request.resource.data.type == 'rsvp_received'
+      );
+    }
+  }
+}

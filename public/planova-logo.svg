@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" fill="none">
+  <!-- Decorative celebratory spark / floral rings -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Soft Olive ring -->
+    <circle cx="40" cy="40" r="36" stroke="#CAD182" stroke-width="2.5" stroke-dasharray="4 3" opacity="0.8" />
+    
+    <!-- Warm Cream backdrop -->
+    <circle cx="40" cy="40" r="30" fill="#FEEAC7" />
+    
+    <!-- Soft Pink Petals -->
+    <circle cx="40" cy="22" r="7" fill="#F7B1B0" opacity="0.8" />
+    <circle cx="40" cy="58" r="7" fill="#F7B1B0" opacity="0.8" />
+    <circle cx="22" cy="40" r="7" fill="#F7B1B0" opacity="0.8" />
+    <circle cx="58" cy="40" r="7" fill="#F7B1B0" opacity="0.8" />
+    
+    <!-- Muted Rose Inner Star -->
+    <path d="M40 24L44 36L56 40L44 44L40 56L36 44L24 40L36 36Z" fill="#D88180" />
+    
+    <!-- Deep Brown Center Spark -->
+    <circle cx="40" cy="40" r="4.5" fill="#724319" />
+  </g>
+
+  <!-- Typography: PLANOVA -->
+  <text x="105" y="55" font-family="'Playfair Display', Georgia, serif" font-size="42" font-weight="700" fill="#724319" letter-spacing="3">PLANOVA</text>
+  
+  <!-- Tagline: Plan Smart. Celebrate Big. -->
+  <text x="108" y="78" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#D88180" letter-spacing="2.2">PLAN SMART. CELEBRATE BIG.</text>
+</svg>
