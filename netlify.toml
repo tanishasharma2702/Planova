@@ -1,0 +1,28 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Route API calls to the Netlify Serverless Function
+[[redirects]]
+  from = "/api/gemini/generateContent"
+  to = "/.netlify/functions/gemini"
+  status = 200
+  force = true
+
+# Single Page Application (SPA) routing fallback for React Router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Production HTTP Security Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

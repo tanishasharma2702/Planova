@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 114 67 25;    /* #724319 Deep Brown */
+    --color-secondary: 216 129 128; /* #D88180 Muted Rose */
+    --color-highlight: 247 177 176; /* #F7B1B0 Soft Pink */
+    --color-surface: 254 234 199;   /* #FEEAC7 Warm Cream */
+    --color-accent: 202 209 130;    /* #CAD182 Soft Olive Green */
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFDF9;
+    color: #724319;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Custom Warm Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FEEAC7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D88180;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #724319;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-cream {
+    background: rgba(254, 234, 199, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(247, 177, 176, 0.35);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(247, 177, 176, 0.4);
+  }
+
+  .gradient-warm {
+    background: linear-gradient(135deg, #FFF9EE 0%, #FEEAC7 50%, #FEE0E0 100%);
+  }
+
+  .gradient-rose {
+    background: linear-gradient(135deg, #D88180 0%, #AA4E4D 100%);
+  }
+
+  .gradient-brown {
+    background: linear-gradient(135deg, #724319 0%, #42250E 100%);
+  }
+
+  .gradient-text-brand {
+    background: linear-gradient(135deg, #724319 0%, #D88180 70%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gradient-hero-badge {
+    background: linear-gradient(90deg, rgba(202, 209, 130, 0.25) 0%, rgba(247, 177, 176, 0.25) 100%);
+  }
+}
